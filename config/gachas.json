@@ -1,0 +1,56 @@
+{
+  "furusato": {
+    "title": "ふるさと納税ガチャ",
+    "api": "ichiba",
+    "categoryLabel": "ジャンル",
+    "priceLabel": "寄付額",
+    "categories": [
+      { "id": "meat", "label": "🥩 お肉", "keyword": "ふるさと納税 牛肉" },
+      { "id": "seafood", "label": "🦀 海鮮", "keyword": "ふるさと納税 海鮮" },
+      { "id": "fruit", "label": "🍇 フルーツ", "keyword": "ふるさと納税 フルーツ" },
+      { "id": "rice", "label": "🍚 お米", "keyword": "ふるさと納税 米" },
+      { "id": "sweets", "label": "🍰 スイーツ", "keyword": "ふるさと納税 スイーツ" }
+    ],
+    "ngKeyword": "定期便",
+    "maxPrice": 30000,
+    "budgets": [10000, 20000, 30000],
+    "sort": "-reviewCount",
+    "pages": 2,
+    "shareText": "ふるさと納税ガチャを回したら「{name}」が出た！"
+  },
+  "present": {
+    "title": "プレゼントガチャ",
+    "api": "ichiba",
+    "categoryLabel": "誰にあげる？",
+    "priceLabel": "",
+    "categories": [
+      { "id": "women", "label": "👩 女性へ", "keyword": "プレゼント 女性 人気" },
+      { "id": "men", "label": "👨 男性へ", "keyword": "プレゼント 男性 人気" },
+      { "id": "friend", "label": "🤝 友達・同僚へ", "keyword": "プチギフト おしゃれ" },
+      { "id": "family", "label": "👪 家族へ", "keyword": "ギフト 両親 人気" }
+    ],
+    "ngKeyword": "業務用",
+    "minPrice": 500,
+    "maxPrice": 10000,
+    "budgets": [3000, 5000, 10000],
+    "sort": "-reviewCount",
+    "pages": 2,
+    "shareText": "プレゼントガチャを回したら「{name}」が出た！"
+  },
+  "hon": {
+    "title": "今日の1冊ガチャ",
+    "api": "books",
+    "categoryLabel": "ジャンル",
+    "priceLabel": "",
+    "categories": [
+      { "id": "manga", "label": "📚 漫画", "booksGenreId": "001001" },
+      { "id": "novel", "label": "📖 小説", "booksGenreId": "001004008" },
+      { "id": "business", "label": "💼 ビジネス", "booksGenreId": "001006" },
+      { "id": "kids", "label": "🧸 絵本・児童書", "booksGenreId": "001003" }
+    ],
+    "budgets": [],
+    "sort": "sales",
+    "pages": 2,
+    "shareText": "今日の1冊ガチャを回したら「{name}」が出た！"
+  }
+}
