@@ -1,4 +1,4 @@
-// 楽天APIからガチャの中身を取ってきて data/*.json に保存するスクリプト
+// 楽天APIからガチャの中身を取ってきて public/data/*.json に保存するスクリプト
 // GitHub Actions から毎日実行される（ローカルでも環境変数を入れれば動く）
 //
 // 必要な環境変数:
@@ -11,7 +11,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "public");
 const { RAKUTEN_APP_ID, RAKUTEN_ACCESS_KEY, RAKUTEN_AFFILIATE_ID, SITE_URL } = process.env;
 
 for (const [k, v] of Object.entries({ RAKUTEN_APP_ID, RAKUTEN_ACCESS_KEY, RAKUTEN_AFFILIATE_ID, SITE_URL })) {
